@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: reactive.mastery
+  web:
+    error:
+      include-binding-errors: always
+      include-message: always
+  r2dbc:
+    url: r2dbc:postgresql://localhost:5432/postgres
+    username: admin
+    password: hello
+
+logging:
+  level:
+    root: INFO
+    org.springframework.r2dbc: DEBUG
+    io.r2dbc.postgresql.QUERY: DEBUG
+    io.r2dbc.postgresql.PARAM: DEBUG
+
+token:
+  secret: 7d9f2a8c3e1b0d5f6a9c8b7e4d3f2a1b0c9d8e7f6a5b4c3d2e1f0a9b8c7d6e5f
